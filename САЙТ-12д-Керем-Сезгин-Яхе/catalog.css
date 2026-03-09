@@ -1,0 +1,528 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and Layout */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fef5f5; /* Light pastel background */
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ff99cc; /* Bright bubblegum pink */
+  padding: 15px 30px;
+  color: #fff; /* White text for contrast */
+}
+
+/* Logo Styling */
+.navbar .logo a {
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  width: 80px; /* Adjusted logo size */
+  height: auto;
+  border-radius: 50%; /* Rounded logo */
+}
+
+/* Navigation Links Styling */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  margin: 0;
+  position: relative; /* To position the dropdown */
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff; /* White text for vibrant background */
+  font-size: 18px;
+  padding: 10px;
+  display: block;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.nav-links li:hover > a {
+  color: #ff3366; /* Darker pink on hover */
+  background-color: #fff; /* White background on hover */
+  border-radius: 5px;
+}
+
+/* Dropdown Arrow */
+.nav-links .dropdown > a::after {
+  content: '▼'; /* Dropdown arrow */
+  font-size: 12px;
+  margin-left: 8px;
+  color: #fff; /* Match link color */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.dropdown:hover > a::after {
+  transform: rotate(180deg); /* Rotate arrow on hover */
+  color: #ff3366; /* Darker pink arrow on hover */
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffb6c1; /* Light pastel pink for dropdown */
+  border-radius: 5px;
+  list-style: none;
+  padding: 10px 0;
+  width: 200px;
+  z-index: 5;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+
+/* Mobile Menu */
+.menu-toggle {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #ff99cc; /* Match navbar background */
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+  }
+
+  .menu-toggle .bar {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 3px 0;
+  }
+}
+
+
+
+/* Add spacing between navbar and hero section */
+header {
+  margin-bottom: 20px; /* Adds spacing between the navbar and the hero section */
+}
+
+/* Page Intro Section */
+.page-intro {
+  background: linear-gradient(135deg, #ffe4e1, #fffaf0); /* Gradient background */
+  text-align: center;
+  padding: 60px 20px;
+  color: #ff5e5b;
+}
+
+.page-intro h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #ff3366; /* Vibrant dark pink */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for text */
+}
+
+.page-intro p {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto; /* Center align paragraph */
+}
+
+
+
+
+/* Catalog Page */
+.catalog-page {
+  background-color: #fffaf0; /* Soft cream background */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.catalog-page h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #ff5e5b; /* Highlighted text color */
+}
+
+.product-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: linear-gradient(145deg, #ffe6e6, #fff5f5);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 250px; /* Consistent card width */
+  height: 450px; /* Set consistent card height for alignment */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-10px); /* Slight lift effect on hover */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px; /* Set consistent image height */
+  border-radius: 10px; /* Rounded corners for images */
+  object-fit: cover; /* Ensure images fit nicely within the card */
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #ff5e5b;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.product-card span {
+  font-size: 1.2rem;
+  color: #ff6a8d;
+  font-weight: bold;
+}
+
+/* Hover Effects */
+.product-card:hover {
+  transform: translateY(-10px); /* Slight lift effect */
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.product-card:hover img {
+  transform: scale(1.05); /* Slight zoom on hover */
+  transition: transform 0.3s ease;
+}
+
+
+/* Price Styling */
+.price-container {
+  display: flex;
+  justify-content: center;
+  align-items: baseline; /* Align text to baseline for better aesthetics */
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff5e5b; /* Match the theme */
+}
+
+.price {
+  position: relative;
+  font-size: 1.8rem; /* Main price size */
+}
+
+.price-small {
+  font-size: 1rem; /* Make the last two digits smaller */
+  vertical-align: super; /* Moves the last two digits slightly up */
+  margin-right: 3px; /* Space before "лв." */
+}
+
+/* Product Actions (Container for Quantity & Buy Button) */
+.product-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* Space between elements */
+  margin-top: 10px;
+}
+
+/* Quantity Selector - Lighter Color */
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  border: 2px solid #ff99b3; /* Lighter pink border */
+  border-radius: 5px;
+  overflow: hidden;
+  background-color: #ffe6ec; /* Soft pastel pink background */
+}
+
+/* Quantity Buttons - Lighter Color */
+.quantity-btn {
+  background-color: #ff99b3; /* Lighter pink */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.quantity-btn:hover {
+  background-color: #ff6a8d; /* Slightly darker pink on hover */
+}
+
+/* Quantity Input */
+.quantity-input {
+  width: 40px;
+  text-align: center;
+  border: none;
+  font-size: 1rem;
+  color: #333;
+  background-color: #ffe6ec; /* Match lighter background */
+}
+
+
+
+
+
+/* Buy Button */
+.buy-button {
+  background-color: #ff3366;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.buy-button:hover {
+  background-color: #ff0033;
+  transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+/* Footer Section */
+footer {
+  background-color: #ffe4e1; /* Bright pastel coral */
+  color: #ff3366; /* Vibrant dark pink for text */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Footer Container */
+.footer-container {
+  display: flex;
+  /*justify-content: space-between; /* Distribute items evenly */
+  align-items: center; /* Align items vertically */
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Footer Logo Section */
+.footer-logo {
+  
+  display: flex;
+  align-items: center; /* Align logo and text vertically */
+  gap: 10px;
+  margin-right: 150px; /* Move the logo and heading down*/
+}
+
+.footer-logo img {
+  width: 50px; /* Adjusted size for alignment */
+  height: auto;
+  border-radius: 50%; /* Rounded logo */
+}
+
+.footer-logo p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #ff3366; /* Vibrant dark pink */
+  margin: 0; /* Ensure no extra spacing */
+}
+
+
+/* Footer Email Section */
+.footer-email {
+  display: flex; /* Use flexbox for centering */
+  flex-direction: column; /* Stack text and form vertically */
+  align-items: center; /* Center horizontally */
+  text-align: center;
+  margin-bottom: 20px; /* Space below the email section */
+}
+
+.footer-email p {
+  font-size: 1rem;
+  color: #ff3366;
+  margin-bottom: 10px;
+}
+
+/* Center the email form */
+.email-form {
+  display: flex; /* Align input and button horizontally */
+  justify-content: flex-start; /* Align content to the left */
+  align-items: center;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+  gap: 10px; /* Spacing between input and button */
+  margin-left: 10px; /* Move the entire form slightly to the left */
+}
+
+.email-form input[type="email"] {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #ff3366;
+  border-radius: 5px;
+  width: 300px; /* Adjust width as needed */
+  text-align: left; /* Ensure text alignment inside the input */
+}
+
+.email-form button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #ff3366;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.email-form button:hover {
+  background-color: #ff0033; /* Darker pink on hover */
+}
+
+
+
+
+/* Footer Navigation */
+.footer-nav {
+  width: 100%; /* Make the nav span the full width */
+  text-align: center; /* Center align the links */
+  margin-bottom: 10px; /* Space below navigation */
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  justify-content: center; /* Center the links */
+  gap: 20px; /* Add spacing between links */
+  padding: 0;
+  margin: 0; /* Remove default margins */
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: #ff3366; /* Vibrant dark pink */
+  font-size: 1rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.footer-links li a:hover {
+  color: #ff0033; /* Darker pink on hover */
+}
+
+/* Social Media Links */
+.footer-socials {
+  display: flex;
+  justify-content: center; /* Center the icons */
+  gap: 20px; /* Space between icons */
+  margin-top: 20px; /* Add spacing above the icons */
+  width: 100%;
+}
+
+/* Footer Social Media Icons */
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.footer-socials a {
+  font-size: 1.8rem;
+  color: #ff3366; /* Default color */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover Effect for Social Media Icons */
+.footer-socials a:hover {
+  color: #ff0033; /* Darker color on hover */
+  transform: scale(1.2); /* Slight zoom effect */
+}
+
+
+
+
+
+.social-icon {
+  text-decoration: none;
+  font-size: 2rem;
+  color: #ff3366; /* Default color */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.2); /* Slight zoom on hover */
+  color: #ff0033; /* Darker pink on hover */
+}
+
+footer p {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #ff3366; /* Footer text in vibrant color */
+}
+
+/* Scroll to Top Button */
+#scrollToTopBtn {
+  display: none; /* Hidden by default */
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 99;
+  font-size: 1.5rem;
+  border: none;
+  outline: none;
+  background-color: #ff3366;
+  color: white;
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+#scrollToTopBtn:hover {
+  background-color: #ff0033;
+  transform: scale(1.1);
+}

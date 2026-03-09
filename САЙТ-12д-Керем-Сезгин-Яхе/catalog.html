@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог</title>
+    <link rel="stylesheet" href="catalog.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="catalog.js" defer></script>
+    <script src="script.js"></script>
+    <link rel="icon" href="Vanilla.ico" type="image/x-icon" sizes="32x32 64x64 128x128 256x256 512x512" />
+<link rel="icon" href="Vanilla.png" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="favicon.png" sizes="512x512" />
+
+  </head>
+  <body>
+    <!-- Header with Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <!-- Replacing "Logo" text with the logo image -->
+          <a href="#">
+            <img src="Vanilla.png" alt="Vanilla Logo" class="logo-image" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Начало</a></li>
+          <li class="dropdown">
+            <a href="catalog.html">Каталог</a> <!-- Link the main button to catalog.html -->
+            <ul class="dropdown-menu">
+              <li><a href="sales.html">Продажби</a></li>
+              <li><a href="promo.html">Промоции</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="author.html">За автора</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </header>
+
+
+
+    <!-- Page Intro Section -->
+<section class="page-intro">
+  <h1>Каталог</h1>
+  <p>Разгледайте нашите специални сладкиши, направени с любов и внимание към детайла.</p>
+</section>
+
+
+    <!-- Catalog Section -->
+    <main>
+      <section id="catalog" class="catalog-page">
+
+
+        <div class="container">
+
+
+          <div class="product-grid">
+
+
+            <div class="product-card">
+              <img src="снимки/borovinkov cheesecake.png" alt="Blueberry Cheesecake" />
+              <h3>Боровинков чийзкейк</h3>
+              <p>№0001001</p>
+              <div class="price-container">
+                <span class="price">12,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Боровинков чийзкейк', '12.99 лв.', 'снимки/borovinkov cheesecake.png', this)">Купи</button>
+              </div>
+            </div>
+            
+
+
+
+            <div class="product-card">
+              <img src="снимки/limonov tart.png" alt="Lemon Tart" />
+              <h3>Лимонов тарт</h3>
+              <p>№0001002</p>
+              <div class="price-container">
+                <span class="price">8,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Лимонов тарт', '8.99 лв.', 'снимки/limonov tart.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+
+            <div class="product-card">
+              <img src="снимки/mus ot malini.png" alt="Raspberry Mousse" />
+              <h3>Мус от малини</h3>
+              <p>№0001003</p>
+              <div class="price-container">
+                <span class="price">12,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Мус от малини', '12.99 лв.', 'снимки/mus ot malini.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+            <div class="product-card">
+              <img src="снимки/morkovena torta.png" alt="Carrot Cake" />
+              <h3>Морковена торта</h3>
+              <p>№0001004</p>
+              <div class="price-container">
+                <span class="price">10,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Баклава', '10.99 лв.', 'снимки/morkovena torta.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+            <div class="product-card">
+              <img src="снимки/baklava.png" alt="Hazelnut Truffle" />
+              <h3>Баклава</h3>
+              <p>№0001005</p>
+              <div class="price-container">
+                <span class="price">5,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Баклава', '5.99 лв.', 'снимки/baklava.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+
+            <div class="product-card">
+              <img src="снимки/mufin red velvet.png" alt="Red Velvet Cupcake" />
+              <h3>Мъфин Ред Велвет</h3>
+              <p>№0001006</p>
+              <div class="price-container">
+                <span class="price">4,<span class="price-small">49</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Мъфин Ред Велвет', '4.49 лв.', 'снимки/mufin red velvet.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+
+            <div class="product-card">
+              <img src="снимки/yagodovo parfe.png" alt="Strawberry Parfait" />
+              <h3>Ягодово парфе</h3>
+              <p>№0001007</p>
+              <div class="price-container">
+                <span class="price">7,<span class="price-small">49</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Ягодово парфе', '7.49 лв.', 'снимки/yagodovo parfe.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+            <div class="product-card">
+              <img src="снимки/shokoladov mus.png" alt="Chocolate Mousse" />
+              <h3>Шоколадов мус</h3>
+              <p>№0001008</p>
+              <div class="price-container">
+                <span class="price">6,<span class="price-small">49</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Шоколодов мус', '6.49 лв.', 'снимки/shokoladov mus.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+            <div class="product-card">
+              <img src="снимки/vanilov sladoled.png" alt="Vanilla Ice Cream" />
+              <h3>Ванилов сладолед</h3>
+              <p>№0001009</p>
+              <div class="price-container">
+                <span class="price">3,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Ванилов сладолед', '3.99 лв.', 'снимки/vanilov sladoled.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+            <div class="product-card">
+              <img src="снимки/shokoladov fudge.png" alt="Chocolate Fudge" />
+              <h3>Шоколадов фъдж</h3>
+              <p>№00010010</p>
+              <div class="price-container">
+                <span class="price">5,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Шоколадов фъдж', '5.99 лв.', 'снимки/shokoladov fudge.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+
+            <div class="product-card">
+              <img src="снимки/plodov tart.png" alt="Fruit Tart" />
+              <h3>Плодов тарт</h3>
+              <p>№00010011</p>
+              <div class="price-container">
+                <span class="price">8,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Плодов тарт', '8.99 лв.', 'снимки/plodov tart.png', this)">Купи</button>
+              </div>
+            </div>
+
+
+
+            <div class="product-card">
+              <img src="снимки/krem karamel.png" alt="Caramel Custard" />
+              <h3>Крем карамел</h3>
+              <p>№00010012</p>
+              <div class="price-container">
+                <span class="price">4,<span class="price-small">99</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Крем карамел', '4.99 лв.', 'снимки/krem karamel.png', this)">Купи</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+
+     <!-- Footer -->
+     <footer>
+      <div class="footer-container">
+        <!-- Footer Logo Section -->
+        <div class="footer-logo">
+          <img src="Vanilla.png" alt="Vanilla Logo" />
+          <p>Сладкарница "Vanilla"</p>
+        </div>
+
+
+
+        <!-- Email Input Section -->
+    <div class="footer-email">
+      <p>Абонирайте се за нашата страница:</p>
+      <form action="#" method="POST" class="email-form">
+        <input type="email" name="email" placeholder="Вашия имейл адрес" required />
+        <button type="submit" class="btn">Абонирай се</button>
+      </form>
+    </div>
+    
+        <!-- Footer Navigation -->
+        <nav class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="author.html">За автора</a></li>
+          </ul>
+        </nav>
+    
+        <!-- Social Media Links -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+      <p>© 2025 Сладкарница "Vanilla". Всички права запазени.</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+<button id="scrollToTopBtn" title="Върни се горе">↑</button>
+
+
+
+  </body>
+</html>

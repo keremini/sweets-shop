@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Промоции</title>
+    <link rel="stylesheet" href="promo.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="promo.js" defer></script>
+    <script src="script.js"></script>
+    <link rel="icon" href="Vanilla.ico" type="image/x-icon" sizes="32x32 64x64 128x128 256x256 512x512" />
+<link rel="icon" href="Vanilla.png" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="favicon.png" sizes="512x512" />
+
+  </head>
+  <body>
+    <!-- Header with Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <!-- Replacing "Logo" text with the logo image -->
+          <a href="#">
+            <img src="Vanilla.png" alt="Vanilla Logo" class="logo-image" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Начало</a></li>
+          <li class="dropdown">
+            <a href="catalog.html">Каталог</a> <!-- Link the main button to catalog.html -->
+            <ul class="dropdown-menu">
+              <li><a href="sales.html">Продажби</a></li>
+              <li><a href="promo.html">Промоции</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="author.html">За автора</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </header>
+
+
+    <main>
+      <section id="promotions" class="promotions-page">
+        <div class="container">
+          <h2>Специални Промоции</h2>
+          <p>Насладете се на нашите най-добри оферти и специални намаления!</p>
+
+          <div class="product-grid">
+
+            <div class="product-card sale">
+              <span class="discount-badge">-20%</span>
+              <img src="снимки/mus ot malini.png" alt="Raspberry Mousse" />
+              <h3>Мус от малини</h3>
+              <p>№0001003</p>
+              <div class="price-container">
+                <span class="old-price">12,<span class="price-small">99</span> лв.</span>
+                <span class="new-price">10,<span class="price-small">39</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Мус от малини', '10.39 лв.', 'снимки/mus ot malini.png', this)">Купи</button>
+
+              </div>
+            </div>
+            
+            <div class="product-card sale">
+              <span class="discount-badge">-15%</span>
+              <img src="снимки/shokoladov fudge.png" alt="Chocolate Fudge" />
+              <h3>Шоколадов фъдж</h3>
+              <p>№00010010</p>
+              <div class="price-container">
+                <span class="old-price">5,<span class="price-small">99</span> лв.</span>
+                <span class="new-price">5,<span class="price-small">09</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Шоколадов фъдж', '5.09 лв.', 'снимки/shokoladov fudge.png', this)">Купи</button>
+              </div>
+            </div>
+
+            <div class="product-card sale">
+              <span class="discount-badge">-25%</span>
+              <img src="снимки/plodov tart.png" alt="Fruit Tart" />
+              <h3>Плодов тарт</h3>
+              <p>№00010011</p>
+              <div class="price-container">
+                <span class="old-price">8,<span class="price-small">99</span> лв.</span>
+                <span class="new-price">6,<span class="price-small">74</span> лв.</span>
+              </div>
+              <div class="product-actions">
+                <div class="quantity-selector">
+                  <button class="quantity-btn decrease">-</button>
+                  <input type="text" value="1" class="quantity-input" readonly />
+                  <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="buy-button" onclick="redirectToPayment('Плодов тарт', '6.74 лв.', 'снимки/plodov tart.png', this)">Купи</button>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+
+     <!-- Footer -->
+     <footer>
+      <div class="footer-container">
+        <!-- Footer Logo Section -->
+        <div class="footer-logo">
+          <img src="Vanilla.png" alt="Vanilla Logo" />
+          <p>Сладкарница "Vanilla"</p>
+        </div>
+
+
+
+        <!-- Email Input Section -->
+    <div class="footer-email">
+      <p>Абонирайте се за нашата страница:</p>
+      <form action="#" method="POST" class="email-form">
+        <input type="email" name="email" placeholder="Вашия имейл адрес" required />
+        <button type="submit" class="btn">Абонирай се</button>
+      </form>
+    </div>
+    
+        <!-- Footer Navigation -->
+        <nav class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="author.html">За автора</a></li>
+          </ul>
+        </nav>
+    
+        <!-- Social Media Links -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+      <p>© 2025 Сладкарница "Vanilla". Всички права запазени.</p>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+<button id="scrollToTopBtn" title="Върни се горе">↑</button>
+
+
+  </body>
+</html>

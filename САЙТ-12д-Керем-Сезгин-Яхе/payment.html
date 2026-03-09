@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Плащане</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="payment.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="payment.js" defer></script>
+
+    <link rel="icon" href="Vanilla.ico" type="image/x-icon" sizes="32x32 64x64 128x128 256x256 512x512" />
+<link rel="icon" href="Vanilla.png" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="favicon.png" sizes="512x512" />
+
+  </head>
+  <body>
+    <!-- Header with Navigation -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <!-- Replacing "Logo" text with the logo image -->
+          <a href="#">
+            <img src="Vanilla.png" alt="Vanilla Logo" class="logo-image" />
+          </a>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Начало</a></li>
+          <li class="dropdown">
+            <a href="catalog.html">Каталог</a> <!-- Link the main button to catalog.html -->
+            <ul class="dropdown-menu">
+              <li><a href="sales.html">Продажби</a></li>
+              <li><a href="promo.html">Промоции</a></li>
+            </ul>
+          </li>
+          
+          <li><a href="contacts.html">Контакти</a></li>
+          <li><a href="author.html">За автора</a></li>
+        </ul>
+        <div class="menu-toggle" id="menu-toggle">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </nav>
+    </header>
+
+
+
+    <body>
+      <main>
+        <section class="payment-page">
+          <h2>Плащане</h2>
+          <div class="payment-container">
+            
+            <!-- Product Details -->
+<div class="product-info">
+  <img id="product-image" src="" alt="Selected Product">
+  <h3 id="product-name"></h3>
+  
+  
+   <!-- Quantity Display -->
+   <p>Количество: <span id="quantity-display"></span></p>
+
+  <!-- Price Display -->
+  <p id="product-price"></p>
+</div>
+
+  
+            <!-- Payment Form -->
+            <form id="paymentForm">
+              <label for="card-name">Име на картодържателя:</label>
+              <input type="text" id="card-name" required placeholder="Въведете име">
+  
+              <label for="card-number">Номер на картата:</label>
+              <input type="text" id="card-number" required placeholder="**** **** **** ****" maxlength="16">
+  
+              <label for="expiry">Валидност:</label>
+              <input type="text" id="expiry" required placeholder="MM/YY" maxlength="5">
+  
+              <label for="cvv">CVV:</label>
+              <input type="text" id="cvv" required placeholder="***" maxlength="3">
+  
+              <button type="submit">Плати</button>
+            </form>
+          </div>
+
+
+
+        </section>
+      </main>
+
+
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-container">
+        <!-- Footer Logo Section -->
+        <div class="footer-logo">
+          <img src="Vanilla.png" alt="Vanilla Logo" />
+          <p>Сладкарница "Vanilla"</p>
+        </div>
+
+
+
+        <!-- Email Input Section -->
+    <div class="footer-email">
+      <p>Абонирайте се за нашата страница:</p>
+      <form action="#" method="POST" class="email-form">
+        <input type="email" name="email" placeholder="Вашия имейл адрес" required />
+        <button type="submit" class="btn">Абонирай се</button>
+      </form>
+    </div>
+    
+        <!-- Footer Navigation -->
+        <nav class="footer-nav">
+          <ul class="footer-links">
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+            <li><a href="author.html">За автора</a></li>
+          </ul>
+        </nav>
+    
+        <!-- Social Media Links -->
+        <div class="footer-socials">
+          <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.twitter.com" target="_blank" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+      <p>© 2025 Сладкарница "Vanilla". Всички права запазени.</p>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+<button id="scrollToTopBtn" title="Върни се горе">↑</button>
+
+
+  </body>
+</html>
